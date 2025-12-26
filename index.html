@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Floor Tiles</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    background:#000;
+    color:#fff;
+    padding:26px 80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+.navbar a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+}
+
+.navbar a:hover{
+    color: lightpink;
+}
+
+/* ===== HEADER ===== */
+.header{
+    background:linear-gradient(to right,lightpink,lightpink);
+    color:#fff;
+    text-align:center;
+    padding:90px 20px;
+}
+
+.header h1{
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.header p{
+    font-size:18px;
+}
+
+/* ===== CARDS ===== */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:45px;
+    padding:80px 100px;
+}
+
+/* STYLISH BIG CARD */
+.card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    transition:0.35s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* BIG IMAGE SHOWROOM STYLE */
+.card img{
+    width:100%;
+    height:320px;        /* IMAGE BOHAT BARI */
+    object-fit:cover;
+}
+
+/* TEXT */
+.card h3{
+    font-size:22px;
+    margin:18px 0 10px;
+    text-align:center;
+    color:#222;
+}
+
+.card p{
+    font-size:15px;
+    color:#555;
+    line-height:1.7;
+    text-align:center;
+    padding:0 22px 28px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.footer p{
+    font-size:14px;
+    margin:6px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1000px){
+    .cards{
+        grid-template-columns:repeat(2,1fr);
+        padding:60px;
+    }
+}
+
+@media(max-width:600px){
+    .cards{
+        grid-template-columns:1fr;
+        padding:35px;
+    }
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+}
+
+</style>
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">TILE WORLD</div>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Floor Tiles</a></li>
+        <li><a href="#">Wall Tiles</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Header -->
+<header class="header">
+    <h1>BATHROOM FLOOR TILES</h1>
+    <p>Perfect tiles for every floor space</p>
+</header>
+
+<!-- Cards Section -->
+<section class="cards">
+
+    <div class="card">
+        <img src="https://st.hzcdn.com/simgs/e331c8c6084fa573_14-0223/home-design.jpg" alt="Bathroom Floor Tiles">
+        <h3>Bathroom Floor Tiles</h3>
+        <p>Water-resistant, anti-slip and elegant tiles designed specially for modern bathrooms.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://www.bhg.com/thmb/V3he5TluI2mJ3zg1ZHSXl-99Fws=/1189x0/filters:no_upscale():strip_icc()/7002697_AA0788_preview-14d7c62cdbb04998a01cb5918ba0547e.jpg" alt="Bathroom Floor Tiles">
+        <h3>bathroom Floor Tiles</h3>
+        <p>Durable and stain-resistant tiles that keep your kitchen stylish and easy to clean.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/95/c7/b6/95c7b61bda4dd17c51ca7b9f43b95822.jpg" alt="bathroom Floor Tiles">
+        <h3>bathroom floor Tiles</h3>
+        <p>Weather-proof and strong tiles ideal for balconies, patios and outdoor areas.</p>
+    </div>
+
+</section>
+<!-- Footer -->
+<footer class="footer">
+<p>© 2025 Tile World</p>
+<p>Quality Tiles for Every Space</p>
+</footer>
+
+
+</body>
+</html>
